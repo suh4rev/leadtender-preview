@@ -1,0 +1,1922 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEADTENDER — Промышленные поставки без посредников</title>
+  <meta name="description" content="Комплексные поставки промышленного оборудования, инструмента и расходных материалов. Работаем напрямую с заводами-производителями. Доставка по всей России.">
+  <meta property="og:title" content="LEADTENDER — Промышленные поставки без посредников">
+  <meta property="og:description" content="Комплексные поставки промышленного оборудования и инструмента. Работаем напрямую с заводами.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://leadtender.ru/image/og-image.png">
+  <meta property="og:url" content="https://leadtender.ru/">
+  <meta property="og:site_name" content="LEADTENDER">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="keywords" content="промышленные поставки, промышленное оборудование, абразивный инструмент, отрезные диски, шлифовальные диски, поставки без посредников, тендеры, оптовые поставки">
+  <link rel="canonical" href="https://leadtender.ru/">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- JSON-LD Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LEADTENDER",
+    "alternateName": "ООО Лидтендер",
+    "url": "https://leadtender.ru",
+    "logo": "https://leadtender.ru/image/short-logo.png",
+    "email": "info@leadtender.ru",
+    "description": "Комплексные поставки промышленного оборудования, инструмента и расходных материалов. Работаем напрямую с заводами-производителями.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "RU"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- AOS.js -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css?v=2">
+  <link rel="stylesheet" href="css/components.css?v=2">
+  <link rel="stylesheet" href="css/layout.css?v=2">
+  <link rel="stylesheet" href="css/animations.css?v=2">
+
+  <style>
+    /* === PRELOADER === */
+    .preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #0A0A0A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    .preloader.hide {
+      opacity: 0;
+      visibility: hidden;
+    }
+    .preloader-logo {
+      width: 420px;
+      max-width: 80vw;
+      opacity: 0;
+      transform: scale(0.9);
+      animation: preloaderIn 1s ease 0.2s forwards;
+    }
+    @keyframes preloaderIn {
+      0% { opacity: 0; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    /* === HERO === */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: #0A0A0A;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background: url('image/hero_banner.webp') center/cover no-repeat;
+      animation: heroZoom 25s ease-out forwards;
+    }
+    @keyframes heroZoom {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.1); }
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 70%, #0A0A0A 100%);
+    }
+    .hero-wrapper {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .hero-layout {
+      position: relative;
+      z-index: 2;
+      padding: 140px 0 80px;
+    }
+    .hero-content {
+      max-width: 1000px;
+      position: relative;
+    }
+
+    /* Label above heading */
+    .hero-label {
+      font-size: 15px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.6);
+      letter-spacing: 0.02em;
+      margin-bottom: 16px;
+    }
+
+    /* Heading */
+    .hero-content h1 {
+      font-size: 64px;
+      font-weight: 800;
+      color: white;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 36px;
+    }
+    .mobile-br { display: none; }
+    .desktop-br { display: inline; }
+    .hero-highlight {
+      color: white;
+      background: var(--color-primary);
+      padding: 1px 1px;
+      display: inline;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+
+    /* Description */
+    .hero-desc {
+      font-size: 20px;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.6;
+      max-width: 600px;
+    }
+    .hero-desc strong {
+      color: rgba(255,255,255,0.95);
+    }
+
+    /* Hero tags */
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 64px;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 22px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.9);
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 50px;
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      animation: heroTagIn 0.5s ease forwards;
+    }
+    .hero-tag:nth-child(1) { animation-delay: 0.5s; }
+    .hero-tag:nth-child(2) { animation-delay: 0.65s; }
+    .hero-tag:nth-child(3) { animation-delay: 0.8s; }
+    @keyframes heroTagIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-tag::before {
+      content: '';
+      width: 14px;
+      height: 14px;
+      background: url('image/galka.webp') no-repeat center / contain;
+      flex-shrink: 0;
+    }
+    @media (max-width: 640px) {
+      .hero-tags { gap: 8px; }
+      .hero-tag { font-size: 12px; padding: 6px 14px; }
+    }
+
+    /* Buttons */
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 48px;
+    }
+    .hero-buttons .btn-lg {
+      padding: 16px 32px;
+      font-size: 18px;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-layout { padding: 120px 0 60px; }
+    }
+    @media (max-width: 640px) {
+      .hero-layout { padding: 100px 0 50px; }
+    }
+
+    /* Fix horizontal overflow from decorative elements (clip preserves sticky) */
+    html {
+      overflow-x: clip;
+    }
+    body {
+      overflow-x: clip;
+    }
+
+    /* === BENTO GRID === */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 16px;
+    }
+    .bento-card {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 220px;
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+    .bento-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-card-hover);
+    }
+    .bento-card-accent {
+      background: var(--color-primary);
+      color: white;
+      grid-row: 1 / 3;
+      min-height: 460px;
+    }
+    .bento-card-accent .bento-card-title { color: white; }
+    .bento-card-accent .bento-card-desc { color: rgba(255,255,255,0.8); }
+    .bento-card-accent .bento-card-link { color: white; border-color: rgba(255,255,255,0.4); }
+    .bento-card-accent .bento-card-link:hover { background: rgba(255,255,255,0.15); }
+    .bento-card-light {
+      background: #F1F5F9;
+      color: var(--color-text-primary);
+    }
+    .bento-card-img {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 55%;
+      height: 70%;
+      object-fit: contain;
+      object-position: bottom right;
+      opacity: 0.9;
+      transition: transform var(--transition-base);
+      pointer-events: none;
+    }
+    .bento-card:hover .bento-card-img {
+      transform: scale(1.05);
+    }
+    .bento-card-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(0,0,0,0.08);
+      margin-left: 8px;
+    }
+    .bento-card-accent .bento-card-count { background: rgba(255,255,255,0.2); }
+    .bento-card-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+    .bento-card-desc {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-top: 4px;
+    }
+    .bento-card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-primary);
+      padding: 8px 16px;
+      border: 1.5px solid var(--color-border);
+      border-radius: 50px;
+      margin-top: 16px;
+      transition: var(--transition-fast);
+      width: fit-content;
+      background: transparent;
+    }
+    .bento-card-light .bento-card-link:hover {
+      border-color: var(--color-primary);
+      background: var(--color-primary-light);
+    }
+    @media (max-width: 1024px) {
+      .bento-grid { grid-template-columns: 1fr 1fr; }
+      .bento-card-accent { grid-row: auto; grid-column: 1 / -1; min-height: 280px; }
+    }
+    @media (max-width: 640px) {
+      .bento-grid { grid-template-columns: 1fr; }
+      .bento-card { min-height: 200px; }
+      .bento-card-accent { min-height: 240px; }
+    }
+
+    /* === HOW WE WORK === */
+    .hw-section {
+      background: #fff;
+    }
+    .hw-section .section-header {
+      margin-bottom: 56px;
+    }
+    .hw-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+    .hw-grid::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: 12.5%;
+      right: 12.5%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--color-primary), var(--color-primary) 30%, #E2E8F0 30%, #E2E8F0 70%, var(--color-primary) 70%);
+      z-index: 0;
+    }
+    .hw-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      padding: 0 16px;
+    }
+    .hw-num {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hw-step:hover .hw-num {
+      transform: scale(1.1);
+    }
+    .hw-num-filled {
+      background: var(--color-primary);
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(220, 38, 38, 0.3);
+    }
+    .hw-num-outline {
+      background: #fff;
+      color: var(--color-primary);
+      border: 2.5px solid var(--color-primary);
+    }
+    .hw-step:hover .hw-num-outline {
+      background: var(--color-primary-light);
+    }
+    .hw-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--color-text-primary);
+      margin-bottom: 8px;
+    }
+    .hw-desc {
+      font-size: 14px;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      max-width: 220px;
+    }
+    @media (max-width: 768px) {
+      .hw-section .section-header { margin-bottom: 32px; }
+      .hw-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 0;
+      }
+      .hw-grid::before { display: none; }
+    }
+    @media (max-width: 480px) {
+      .hw-grid { grid-template-columns: 1fr; gap: 36px; }
+    }
+
+    /* === ABOUT === */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.65fr 1.2fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .about-checklist {
+      list-style: none;
+      padding: 0;
+      margin: 24px 0;
+    }
+    .about-checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 8px 0;
+      font-size: 15px;
+      color: var(--color-text-body);
+    }
+    .about-checklist-icon {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      color: var(--color-primary);
+      margin-top: 2px;
+    }
+    .about-image-wrap {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+    }
+    .about-image-wrap img {
+      width: 100%;
+      display: block;
+    }
+    .about-stats-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      opacity: 1;
+      border-radius: var(--radius-xl);
+    }
+    .about-stat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .about-stat-num {
+      font-size: 52px;
+      font-weight: 800;
+      color: white;
+      line-height: 1;
+    }
+    .about-stat-label {
+      font-size: 16px;
+      color: rgba(255,255,255,0.65);
+      margin-top: 8px;
+    }
+    @media (max-width: 1024px) {
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    /* === STATS === */
+    .stats-grid {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+    }
+    .stat-item {
+      flex: 1;
+      text-align: center;
+      padding: 16px 24px;
+      position: relative;
+    }
+    .stat-item:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1px;
+      height: 48px;
+      background: var(--color-border);
+    }
+    .stat-number {
+      font-size: 64px;
+      font-weight: 800;
+      color: var(--color-primary);
+      line-height: 1;
+    }
+    .stat-label {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--color-text-muted);
+      margin-top: 8px;
+    }
+    @media (max-width: 640px) {
+      .stats-grid { flex-wrap: wrap; }
+      .stat-item { flex: 0 0 50%; }
+      .stat-item:nth-child(2)::after { display: none; }
+      .stat-number { font-size: 48px; }
+    }
+
+    /* === ADVANTAGES — accordion panels === */
+    .adv-section {
+      background: #111;
+      position: relative;
+      overflow: hidden;
+      padding: 80px 0;
+    }
+    .adv-section .container {
+      position: relative;
+      z-index: 2;
+    }
+    .adv-bg-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: clamp(600px, 50vw, 800px);
+      font-weight: 900;
+      font-style: italic;
+      color: rgba(255,255,255,0.03);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+      letter-spacing: -0.02em;
+      z-index: 1;
+    }
+
+    .adv-panels {
+      display: flex;
+      gap: 4px;
+      margin-top: 48px;
+      height: 260px;
+    }
+    .adv-panel {
+      position: relative;
+      flex: 1;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 16px;
+      padding: 28px 24px;
+      cursor: pointer;
+      overflow: hidden;
+      transition: flex 0.5s cubic-bezier(0.4, 0, 0.2, 1), background 0.3s ease, border-color 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .adv-panel:hover {
+      flex: 2.5;
+      background: rgba(255,255,255,0.07);
+      border-color: var(--color-primary);
+    }
+    .adv-panel-num {
+      font-size: 72px;
+      font-weight: 900;
+      font-style: italic;
+      color: var(--color-primary);
+      line-height: 1;
+      transition: all 0.4s ease;
+    }
+    .adv-panel:hover .adv-panel-num {
+      color: #fff;
+      font-size: 52px;
+    }
+    .adv-panel-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .adv-panel-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: white;
+      white-space: nowrap;
+      letter-spacing: 0.03em;
+      line-height: 1.15;
+    }
+    .adv-panel-desc {
+      font-size: 15px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.6;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, opacity 0.3s ease 0.1s;
+    }
+    .adv-panel:hover .adv-panel-desc {
+      max-height: 150px;
+      opacity: 1;
+    }
+    /* красная линия сверху при hover */
+    .adv-panel::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 24px;
+      right: 24px;
+      height: 3px;
+      background: var(--color-primary);
+      border-radius: 0 0 3px 3px;
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+    .adv-panel:hover::before {
+      transform: scaleX(1);
+    }
+
+    @media (max-width: 1024px) {
+      .adv-panels { height: 180px; }
+      .adv-panel-num { font-size: 40px; }
+      .adv-panel:hover .adv-panel-num { font-size: 32px; }
+      .adv-panel-title { font-size: 15px; }
+    }
+    @media (max-width: 768px) {
+      .adv-panels { flex-direction: column; height: auto; }
+      .adv-panel { padding: 20px; flex: none; flex-direction: row; align-items: center; gap: 20px; cursor: default; }
+      .adv-panel:hover { flex: none; }
+      .adv-panel-num { font-size: 36px; }
+      .adv-panel:hover .adv-panel-num { font-size: 36px; color: var(--color-primary); }
+      .adv-panel-desc { max-height: none; opacity: 1; }
+      .adv-panel::before { display: none; }
+    }
+
+    /* === MARQUEE (бегущая строка) === */
+    .marquee {
+      overflow: hidden;
+      white-space: nowrap;
+      background: #f0f0f0;
+      padding: 14px 0;
+    }
+    .marquee-track {
+      display: inline-flex;
+      animation: marqueeScroll 40s linear infinite;
+    }
+    .marquee-track span {
+      font-size: 14px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #444;
+      padding: 0 20px;
+    }
+    .marquee-track .marquee-dot {
+      color: var(--color-primary);
+      font-size: 8px;
+      padding: 0 12px;
+      display: inline-flex;
+      align-items: center;
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* === TRUST BAR === */
+    .trust-bar {
+      padding: 48px 0;
+      background: #fff;
+      border-top: 1px solid var(--color-border-light);
+      border-bottom: 1px solid var(--color-border-light);
+    }
+    .trust-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.3s ease;
+    }
+    .trust-item:hover {
+      color: var(--color-primary);
+    }
+    .trust-item:hover .trust-icon {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      background: var(--color-primary-light);
+    }
+    .trust-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #F1F5F9;
+      color: #64748B;
+      border: 1.5px solid transparent;
+      transition: border-color 0.3s ease, color 0.3s ease, background 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .trust-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .trust-label {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--color-text-primary);
+      line-height: 1.2;
+    }
+    .trust-sub {
+      font-size: 12px;
+      color: var(--color-text-muted);
+      margin-top: 2px;
+    }
+    @media (max-width: 1024px) {
+      .trust-bar-inner { flex-wrap: wrap; gap: 16px 32px; justify-content: center; }
+    }
+    @media (max-width: 768px) {
+      .trust-bar { padding: 32px 0; }
+      .trust-bar-inner { gap: 16px 24px; }
+      .trust-item { flex: 0 0 calc(50% - 12px); }
+    }
+
+    /* === CTA BANNER === */
+    .cta-banner {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+      border-radius: var(--radius-xl);
+      padding: 56px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--color-primary);
+    }
+    .cta-banner::after {
+      content: '';
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(220,38,38,0.08), transparent 70%);
+      pointer-events: none;
+    }
+    .cta-banner h2 {
+      color: white;
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+    .cta-banner p {
+      color: rgba(255,255,255,0.7);
+      font-size: 16px;
+      max-width: 520px;
+      line-height: 1.7;
+    }
+    .cta-contacts {
+      display: flex;
+      gap: 24px;
+      margin-top: 16px;
+    }
+    .cta-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.6);
+      font-size: 14px;
+    }
+    .cta-contact-item svg { color: var(--color-primary); }
+    @media (max-width: 1024px) {
+      .cta-banner { flex-direction: column; text-align: center; padding: 40px 28px; }
+      .cta-banner p { max-width: 100%; }
+      .cta-contacts { justify-content: center; flex-wrap: wrap; }
+    }
+
+    /* === NEWS === */
+    .news-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 36px;
+    }
+    .news-all-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--color-text-body);
+      transition: color 0.2s;
+    }
+    .news-all-link:hover {
+      color: var(--color-primary);
+    }
+    .news-grid-wrap {
+      position: relative;
+    }
+    .news-grid {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 8px 0 8px;
+    }
+    .news-grid::-webkit-scrollbar { display: none; }
+    .news-arrow {
+      position: absolute;
+      top: 108px;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--color-bg-white);
+      border: 1px solid var(--color-border-light);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 2;
+      transition: all 0.2s;
+      color: var(--color-text-primary);
+    }
+    .news-arrow:hover {
+      background: var(--color-primary);
+      color: #fff;
+      border-color: var(--color-primary);
+    }
+    .news-arrow-left { left: -20px; }
+    .news-arrow-right { right: -20px; }
+    @media (max-width: 768px) {
+      .news-arrow { display: none; }
+    }
+    .news-card {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: transform var(--transition-base);
+      flex: 0 0 340px;
+      scroll-snap-align: start;
+    }
+    .news-card:hover {
+      transform: translateY(-4px);
+    }
+    .news-card:hover h3 {
+      color: var(--color-primary);
+    }
+    .news-card-img {
+      width: 100%;
+      height: 200px;
+      border-radius: var(--radius-md);
+      margin-bottom: 16px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: box-shadow var(--transition-base);
+    }
+    .news-card:hover .news-card-img {
+      box-shadow: var(--shadow-card-hover);
+    }
+    .news-card-body h3 {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--color-text-primary);
+      margin-bottom: 8px;
+      transition: color 0.2s;
+    }
+    .news-card-date {
+      font-size: 14px;
+      color: var(--color-text-muted);
+    }
+    @media (max-width: 768px) {
+      .news-card { flex: 0 0 240px; }
+    }
+
+    /* === CONTACT FORM SECTION (two columns) === */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .contact-info {
+      position: sticky;
+      top: 100px;
+      overflow: visible !important;
+    }
+    .contact-details {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .contact-detail-row {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      padding: 20px;
+      background: var(--color-bg);
+      border-radius: 14px;
+      border: 1px solid transparent;
+      transition: all 0.25s ease;
+    }
+    .contact-detail-row.cd-wide {
+      grid-column: span 2;
+    }
+    a.contact-detail-row:hover {
+      border-color: var(--color-primary);
+      background: var(--color-primary-light);
+    }
+    .contact-detail-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--color-primary-light);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-detail-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+    .contact-detail-value {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--color-text-primary);
+      margin-top: 2px;
+    }
+    .contact-detail-row.cd-accent {
+      background: var(--color-primary);
+      color: white;
+    }
+    .contact-detail-row.cd-accent .contact-detail-icon {
+      background: rgba(255,255,255,0.2);
+      color: white;
+    }
+    .contact-detail-row.cd-accent .contact-detail-label {
+      color: rgba(255,255,255,0.7);
+    }
+    .contact-detail-row.cd-accent .contact-detail-value {
+      color: white;
+    }
+    .contact-detail-row.cd-accent:hover {
+      background: var(--color-primary-hover, #c62828);
+      border-color: transparent;
+    }
+    .contact-form-wrap {
+      background: var(--color-bg-white);
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.04);
+    }
+    @media (max-width: 1024px) {
+      .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+      .contact-info { position: static; }
+    }
+    @media (max-width: 640px) {
+      .contact-form-wrap { padding: 24px 20px; }
+    }
+
+/* News item */
+.news-item { display: flex; gap: 20px; }
+
+/* Contact grid */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* Play button overlay */
+.video-thumb { position: relative; }
+.play-btn { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 40px; color: #888888; }
+
+/* Advantage item */
+.advantage { text-align: center; padding: 16px; }
+.advantage-icon { width: 68px; height: 68px; background: #FEF2F2; border-radius: 50%; margin: 0 auto 10px; display: flex; align-items: center; justify-content: center; font-size: 24px; color: #E02020; }
+
+/* Category card */
+.cat-card { cursor: pointer; }
+.cat-card:hover .cat-name { color: #E02020; }
+.cat-name { font-size: 16px; font-weight: 500; color: #555555; margin-top: 10px; transition: color .2s; }
+.info-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 768px) { .info-list { grid-template-columns: 1fr; } }
+/* Manufacturer card */
+.manufacturer-card { border: 1px solid #E5E5E5; border-radius: 10px; padding: 18px 20px; background: #FAFAFA; transition: all .2s; margin-top: 6px; }
+.manufacturer-card:hover { border-color: #D0D0D0; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+
+/* Docs card */
+.docs-card { border: 1px solid #E5E5E5; border-radius: 10px; padding: 18px 20px; background: #fff; margin-top: 6px; }
+.doc-link { display: flex; align-items: center; gap: 10px; font-size: 15px; color: #333; text-decoration: none; padding: 6px 0; transition: color .15s; }
+.doc-link:hover { color: #E02020; }
+
+/* Catalog breadcrumb */
+.catalog-breadcrumb { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; padding: 12px 20px; background: #F5F5F5; border-radius: 10px; border: 1px solid #E5E5E5; min-height: 52px; }
+.catalog-breadcrumb-home { font-size: 15px; color: #E02020; cursor: pointer; transition: color .15s; }
+.catalog-breadcrumb-home:hover { color: #C41818; text-decoration: underline; }
+.catalog-breadcrumb-sep { font-size: 13px; color: #CCCCCC; }
+.catalog-breadcrumb-current { font-size: 15px; font-weight: 600; color: #1A1A1A; }
+.catalog-breadcrumb-reset { margin-left: auto; width: 28px; height: 28px; border-radius: 50%; border: 1px solid #D0D0D0; background: #fff; cursor: pointer; font-size: 13px; color: #888; display: flex; align-items: center; justify-content: center; transition: all .15s; }
+.catalog-breadcrumb-reset:hover { background: #FEF2F2; border-color: #E02020; color: #E02020; }
+
+/* Catalog sidebar */
+.catalog-sidebar { width: 300px; flex-shrink: 0; border: 1px solid #E5E5E5; border-radius: 10px; background: #fff; overflow: hidden; min-height: 600px; align-self: flex-start; position: sticky; top: 70px; }
+.catalog-cat-btn { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 20px; font-size: 16px; font-weight: 500; color: #333; border: none; background: none; cursor: pointer; text-align: left; transition: all .15s; border-bottom: 1px solid #F0F0F0; }
+.catalog-cat-btn:last-child { border-bottom: none; }
+.catalog-cat-btn:hover { background: #F5F5F5; }
+.catalog-cat-btn.active { background: #FEF2F2; color: #E02020; }
+.catalog-cat-icon { width: 38px; height: 38px; background: #F5F5F5; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #888; flex-shrink: 0; transition: all .15s; }
+.catalog-cat-btn.active .catalog-cat-icon { background: rgba(224,32,32,.1); color: #E02020; }
+.catalog-sub-list { border-bottom: 1px solid #F0F0F0; }
+.catalog-sub-btn { display: block; width: 100%; padding: 10px 20px 10px 58px; font-size: 15px; color: #666; border: none; background: none; cursor: pointer; text-align: left; transition: all .15s; }
+.catalog-sub-btn:hover { background: #F5F5F5; color: #333; }
+.catalog-sub-btn.active { color: #E02020; font-weight: 500; background: #FEF2F2; }
+@media (max-width: 768px) {
+  .catalog-sidebar { width: 100%; }
+  .catalog-sidebar + div .grid-3 { grid-template-columns: 1fr 1fr; }
+}
+
+/* Section blocks */
+.section-block { background: #fff; border-radius: 14px; padding: 40px; border: 1px solid #E5E5E5; }
+.section-header { margin-bottom: 28px; }
+.section-title { font-size: 36px; font-weight: 800; color: #1A1A1A; margin: 0 0 6px; }
+.section-subtitle { font-size: 16px; color: #888; margin: 0; }
+
+/* Advantage cards */
+.advantage-card { padding: 24px; border-radius: 12px; background: #FAFAFA; border: 1px solid #F0F0F0; transition: all .2s; }
+.advantage-card:hover { border-color: #E5E5E5; box-shadow: 0 2px 12px rgba(0,0,0,.04); }
+.advantage-card-icon { width: 52px; height: 52px; background: #FEF2F2; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #E02020; margin-bottom: 14px; }
+
+/* Category cards */
+.category-card { display: flex; align-items: center; gap: 16px; padding: 20px; border-radius: 12px; border: 1px solid #E5E5E5; background: #fff; cursor: pointer; transition: all .2s; }
+.category-card:hover { border-color: #D0D0D0; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+.category-card:hover .category-card-icon { background: #FEF2F2; color: #E02020; }
+.category-card-icon { width: 52px; height: 52px; background: #F5F5F5; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #888; flex-shrink: 0; transition: all .2s; }
+
+/* Hero stats strip */
+.hero-stats { display: flex; justify-content: space-around; padding: 48px 0; }
+.hero-stat { text-align: center; }
+.hero-stat-num { display: block; font-size: 56px; font-weight: 800; color: #E02020; line-height: 1; }
+.hero-stat-label { display: block; font-size: 18px; color: #555; margin-top: 10px; font-weight: 500; }
+@media (max-width: 768px) {
+  .hero-stats { flex-wrap: wrap; gap: 24px; padding: 24px 0; }
+  .hero-stat { width: 45%; }
+  .hero-stat-num { font-size: 32px; }
+}
+
+/* CTA banner */
+.cta-banner { background: linear-gradient(135deg, #E02020 0%, #C41818 100%); border-radius: 14px; padding: 48px 40px; display: flex; align-items: center; justify-content: space-between; }
+
+@media (max-width: 768px) {
+  .section-block { padding: 24px; }
+  .cta-banner { padding: 28px 24px; }
+}
+
+/* Dark Hero */
+.hero-dark {
+  position: relative; overflow: hidden; border-radius: 12px;
+  background: url('image/hero_banner.png?v=2') 70% center / cover no-repeat, #0A0A0A;
+  padding: 40px 56px; text-align: left; min-height: 400px;
+  display: flex; align-items: center; justify-content: flex-start;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 70%, #0A0A0A 100%), linear-gradient(to right, rgba(0,0,0,.85) 0%, rgba(0,0,0,.55) 30%, rgba(0,0,0,.15) 55%, transparent 70%);
+}
+.hero-particles { position: absolute; inset: 0; pointer-events: none; }
+.hero-spark {
+  position: absolute; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,140,50,.9) 0%, rgba(224,32,32,.6) 50%, transparent 100%);
+  animation: sparkle ease-in-out infinite alternate;
+}
+@keyframes sparkle {
+  0% { transform: scale(0.5); opacity: 0.2; }
+  100% { transform: scale(1.2); opacity: 1; }
+}
+.hero-content { position: relative; z-index: 2; max-width: 680px; margin: 0; }
+.hero-tags { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 42px; }
+.hero-tag { padding: 8px 20px; border-radius: 99px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.08); color: rgba(255,255,255,.9); font-size: 14px; font-weight: 500; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.hero-badge {
+  display: inline-block; padding: 6px 20px; border-radius: 99px;
+  border: 1px solid rgba(224,32,32,.5); background: rgba(224,32,32,.2);
+  color: #FFFFFF; font-size: 13px; font-weight: 700; letter-spacing: .1em; margin-bottom: 24px;
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  text-shadow: 0 1px 4px rgba(0,0,0,.5);
+}
+.hero-title {
+  font-size: 42px; font-weight: 800; color: #FFFFFF; line-height: 1.2; margin: 0 0 18px;
+  text-shadow: 0 2px 8px rgba(0,0,0,.8), 0 4px 24px rgba(0,0,0,.5);
+}
+.hero-sub {
+  font-size: 18px; color: rgba(255,255,255,.85); line-height: 1.6; margin: 0;
+  text-shadow: 0 1px 6px rgba(0,0,0,.8), 0 2px 16px rgba(0,0,0,.5);
+}
+.btn-hero { padding: 16px 32px; font-size: 17px; border-radius: 10px; box-shadow: 0 4px 20px rgba(224,32,32,.3); }
+.btn-hero:hover { box-shadow: 0 6px 28px rgba(224,32,32,.5); }
+.btn-hero-outline {
+  padding: 16px 32px; font-size: 17px; border-radius: 10px;
+  background: transparent; border: 1px solid rgba(255,255,255,.25); color: rgba(255,255,255,.8);
+  cursor: pointer; transition: all .2s;
+}
+.btn-hero-outline:hover { border-color: rgba(255,255,255,.5); color: #fff; background: rgba(255,255,255,.05); }
+.hero-line {
+  position: absolute; background: linear-gradient(90deg, transparent, rgba(224,32,32,.15), transparent);
+  height: 1px; pointer-events: none;
+}
+.hero-line-1 { bottom: 30%; left: 0; right: 0; transform: rotate(-3deg); }
+.hero-line-2 { top: 25%; left: 0; right: 0; transform: rotate(2deg); opacity: .5; }
+
+@media (max-width: 768px) {
+  .hero-dark { padding: 40px 24px; min-height: 280px; }
+  .hero-title { font-size: 28px; }
+  .hero-sub { font-size: 16px; }
+  .btn-hero, .btn-hero-outline { padding: 14px 24px; font-size: 15px; }
+}
+
+    /* === REVIEWS === */
+    .reviews-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 36px;
+    }
+    .reviews-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .review-card {
+      background: var(--color-bg-white);
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+    }
+    .review-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card-hover);
+    }
+    .review-card-stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 16px;
+    }
+    .review-card-text {
+      font-size: 15px;
+      color: var(--color-text-body);
+      line-height: 1.7;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .review-card-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-top: 1px solid var(--color-border-light);
+      padding-top: 16px;
+      margin-top: 18px;
+    }
+    .review-card-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+      color: white;
+      flex-shrink: 0;
+    }
+    .review-card-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-text-primary);
+    }
+    .review-card-role {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      margin-top: 1px;
+    }
+    @media (max-width: 1024px) {
+      .reviews-row { grid-template-columns: repeat(2, 1fr); }
+      .reviews-row .review-card:last-child { display: none; }
+    }
+    @media (max-width: 640px) {
+      .reviews-row { grid-template-columns: 1fr; }
+      .reviews-row .review-card:last-child { display: flex; }
+      .reviews-header { flex-direction: column; gap: 12px; }
+    }
+
+    /* Mobile-only elements (hidden on desktop) */
+    .mobile-btn-after { display: none; }
+    .mobile-br { display: none; }
+
+    /* =============================================
+       MOBILE FIXES (768px and below)
+       ============================================= */
+
+    @media (max-width: 768px) {
+      /* Hero — taller on mobile, tags above h1 */
+      .hero-overlay {
+        background: linear-gradient(to bottom, transparent 65%, #0A0A0A 100%), linear-gradient(to right, rgba(0,0,0,.9) 0%, rgba(0,0,0,.7) 50%, rgba(0,0,0,.45) 100%);
+      }
+      .hero-bg { background-position: 70% center !important; }
+      .hero { min-height: 110vh; }
+      .hero-layout { padding: 50px 0 60px; }
+      .hero-content {
+        display: flex;
+        flex-direction: column;
+      }
+      .hero-content .hero-tags { order: -1; margin-bottom: 40px; margin-top: 0; flex-direction: column; align-items: flex-start; gap: 8px; }
+      .hero-tag { padding: 5px 14px; font-size: 12px; }
+      .hero-content h1 { font-size: 36px; white-space: normal !important; }
+      .mobile-br { display: block; }
+      .desktop-br { display: none; }
+      .hero-content .hero-desc { order: 1; font-size: 17px; }
+      .hero-content .hero-buttons { order: 2; }
+      .hero-buttons { flex-direction: column; gap: 12px; align-items: flex-start; }
+      .hero-buttons .btn-lg { padding: 14px 28px; font-size: 16px; }
+      .hero-buttons .btn { text-align: center; }
+      .hero-line, .hero-sphere { display: none; }
+
+      /* Labels & titles — left align, same size as "Есть вопросы?" */
+      .section-header, .section-header.text-center { text-align: left; }
+      .section-label { text-align: left; }
+      .section-title { font-size: 32px; text-align: left; }
+
+      /* Buttons — left align */
+      .text-center.mt-6 { text-align: left; }
+
+      /* News — move button after cards */
+      .news-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+      }
+      .news-header .btn { display: none; }
+
+      /* Reviews — move button after cards */
+      .reviews-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+      }
+      .reviews-header .btn { display: none; }
+
+      /* Show duplicate buttons after content (added via CSS pseudo won't work, use hidden elements) */
+
+      /* Submit button in form — smaller, left-aligned */
+      .btn.btn-secondary.btn-lg.w-full {
+        width: auto;
+        padding: 14px 32px;
+        font-size: 15px;
+      }
+
+      /* Show mobile buttons after news/reviews */
+      .mobile-btn-after {
+        display: block;
+        margin-top: 20px;
+      }
+      .mobile-br { display: block; }
+
+      /* Form section title — match other titles */
+      #form h2 { font-size: 32px !important; }
+
+      /* Trust bar — hide on mobile */
+      .trust-bar { display: none; }
+
+      /* Bento — hide accent card, 1 column for subcategories */
+      .bento-card-accent { display: none; }
+      .bento-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .bento-card-accent { grid-column: auto; }
+      .bento-card {
+        min-height: auto;
+        padding: 20px;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+      }
+      .bento-card-img {
+        position: relative !important;
+        width: 80px !important;
+        height: 80px !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        flex-shrink: 0;
+        order: -1;
+        object-fit: contain;
+        opacity: 1;
+      }
+      .bento-card > div { flex: 1; min-width: 0; }
+      .bento-card-link {
+        font-size: 12px;
+        padding: 5px 12px;
+        margin-top: 8px;
+      }
+      .bento-card-title { font-size: 16px; }
+      .bento-card-count { display: none; }
+      .bento-card-desc { font-size: 12px; }
+
+      /* About overlay stats */
+      .about-overlay { padding: 16px; }
+      .about-stat-grid { gap: 12px; }
+
+      /* Advantages — smaller panels with spacing */
+      .adv-section h2 { font-size: 32px !important; }
+      .adv-panel { padding: 24px 20px; margin-bottom: 12px; }
+      .adv-panel-title { font-size: 20px; }
+      .adv-panel-desc { font-size: 13px; }
+
+      /* How we work — compact 2x2 */
+      .hw-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 24px;
+      }
+      .hw-grid::before { display: none; }
+      .hw-num { width: 56px; height: 56px; font-size: 22px; }
+      .hw-title { font-size: 15px; }
+      .hw-desc { font-size: 12px; max-width: none; }
+
+      /* CTA button — left align */
+      .about-cta, .partner-cta { text-align: left; }
+      #form .contact-layout .btn { width: auto; }
+      #about .about-grid div[style*="flex-end"] { justify-content: flex-start !important; }
+      #about .about-image-wrap { display: none; }
+
+      /* News carousel — free scroll on mobile */
+      .news-grid { scroll-snap-type: none; }
+      .news-card { scroll-snap-align: none; flex: 0 0 280px; }
+
+      /* Reviews */
+      .review-card { padding: 20px; }
+
+    }
+
+    @media (max-width: 480px) {
+      .hero-content h1 { font-size: 32px; }
+      .hero-content .hero-desc { font-size: 15px; }
+      .hero-buttons .btn-lg { font-size: 15px; }
+      .hero-tags { flex-wrap: wrap; }
+
+      /* Trust bar — keep 2 cols on small */
+
+      /* Bento — even smaller on tiny screens */
+      .bento-card-img { width: 90px !important; height: 90px !important; }
+      .bento-card-title { font-size: 14px; }
+
+      /* Section titles — keep 32px same as 768px */
+      .section-title { font-size: 32px; }
+
+      /* Advantages */
+      .adv-panel-title { font-size: 18px; }
+      .adv-panel-desc { font-size: 13px; }
+
+      /* How we work */
+      .hw-num { width: 56px; height: 56px; font-size: 20px; }
+      .hw-title { font-size: 15px; }
+    }
+
+    /* Вытянутые экраны (iPhone 12 Pro, Samsung и подобные) */
+    @media (max-width: 480px) and (min-height: 800px) {
+      .hero { min-height: 95vh !important; }
+      .hero-content h1 { font-size: 36px; }
+      .hero-content .hero-desc { font-size: 17px; }
+      .desktop-br { display: inline !important; }
+    }
+
+    /* Очень вытянутые экраны (Samsung S20 Ultra и подобные, ratio > 2) */
+    @media (max-width: 480px) and (min-height: 900px) {
+      .hero { min-height: 85vh !important; }
+      .hero-layout { padding: 30px 0 60px; }
+    }
+  </style>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <img src="image/long-logo-white.png" alt="LEADTENDER" class="preloader-logo">
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Header (injected by JS) -->
+  <div id="header"></div>
+
+  <!-- ============================================
+       СЕКЦИЯ 1: HERO
+       ============================================ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Decorative elements -->
+    <div class="hero-line" style="top:30%; left:0; width:400px; transform:rotate(-5deg);"></div>
+    <div class="hero-line" style="top:60%; right:0; width:300px; transform:rotate(3deg); animation-delay:-8s;"></div>
+    <div class="hero-sphere" style="width:400px; height:400px; top:0; right:10%;"></div>
+    <div class="hero-sphere" style="width:250px; height:250px; bottom:10%; left:5%;"></div>
+
+    <div class="hero-wrapper">
+      <div class="hero-layout">
+        <!-- Left: main content -->
+        <div class="hero-content">
+          <div class="hero-tags" data-aos="fade-up" data-aos-delay="100">
+            <span class="hero-tag">Участвуем в тендерах</span>
+            <span class="hero-tag">Оптовые поставки</span>
+            <span class="hero-tag">Доставка по всей РФ</span>
+          </div>
+
+          <h1 data-aos="fade-up" data-aos-delay="200" style="white-space: nowrap;">
+            ПРОМЫШЛЕННЫЕ<br class="mobile-br"> ПОСТАВКИ<br>БЕЗ ПОСРЕДНИКОВ
+          </h1>
+
+          <p data-aos="fade-up" data-aos-delay="300" class="hero-desc">
+            Надёжное снабжение вашего предприятия<br class="desktop-br">
+            по всей России. Работаем напрямую<br class="desktop-br">
+            с заводами-производителями.
+          </p>
+
+          <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+            <a href="contacts.html#form" class="btn btn-primary btn-lg">Связаться с нами</a>
+            <a href="catalog.html" class="btn btn-outline-white btn-lg">Смотреть каталог</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       СЕКЦИЯ 2: КАТЕГОРИИ — BENTO GRID
+       ============================================ -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <div class="section-label">КАТЕГОРИИ</div>
+        <h2 class="section-title">Наша продукция</h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- 1. Абразивный — акцентная большая красная -->
+        <a href="catalog.html?cat=abrasive" class="bento-card bento-card-accent" data-aos="fade-up" data-aos-delay="0">
+          <div>
+            <div class="bento-card-title" style="font-size:26px;">
+              Абразивный инструмент
+              <span class="bento-card-count">6</span>
+            </div>
+            <div class="bento-card-desc" style="color:rgba(255,255,255,0.75);">Отрезные, шлифовальные и лепестковые круги</div>
+          </div>
+          <span class="bento-card-link">Смотреть товары →</span>
+          <img src="image/Все_диски.png" alt="Абразивный инструмент" class="bento-card-img" style="width:70%; height:85%; bottom:19%; right:6%;" loading="lazy">
+        </a>
+
+        <!-- 2. Отрезные диски -->
+        <a href="catalog.html?cat=abrasive&sub=cut" class="bento-card bento-card-light" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="bento-card-title">
+              Отрезные диски
+              <span class="bento-card-count">3</span>
+            </div>
+            <div class="bento-card-desc">Для резки металла и нержавеющей стали</div>
+          </div>
+          <span class="bento-card-link">Смотреть →</span>
+          <img src="image/Отрезные.webp" alt="Отрезные диски" class="bento-card-img" style="width:50%; height:65%;" loading="lazy">
+        </a>
+
+        <!-- 3. Шлифовальные диски -->
+        <a href="catalog.html?cat=abrasive&sub=grind" class="bento-card bento-card-light" data-aos="fade-up" data-aos-delay="200">
+          <div>
+            <div class="bento-card-title">
+              Шлифовальные диски
+              <span class="bento-card-count">1</span>
+            </div>
+            <div class="bento-card-desc">Зачистка швов, снятие фасок, выравнивание</div>
+          </div>
+          <span class="bento-card-link">Смотреть →</span>
+          <img src="image/Шлифовальные.webp" alt="Шлифовальные диски" class="bento-card-img" style="width:50%; height:65%;" loading="lazy">
+        </a>
+
+        <!-- 4. Лепестковые диски -->
+        <a href="catalog.html?cat=abrasive&sub=flap" class="bento-card bento-card-light" data-aos="fade-up" data-aos-delay="100">
+          <div>
+            <div class="bento-card-title">
+              Лепестковые диски
+              <span class="bento-card-count">2</span>
+            </div>
+            <div class="bento-card-desc">Финишная шлифовка и обработка поверхностей</div>
+          </div>
+          <span class="bento-card-link">Смотреть →</span>
+          <img src="image/Лепестковые.webp" alt="Лепестковые диски" class="bento-card-img" style="width:45%; height:60%;" loading="lazy">
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Бегущая строка -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Промышленные поставки</span><span class="marquee-dot">&bull;</span>
+      <span>Поставки по тендерам</span><span class="marquee-dot">&bull;</span>
+      <span>Без посредников</span><span class="marquee-dot">&bull;</span>
+      <span>Доставка по всей России</span><span class="marquee-dot">&bull;</span>
+      <span>Сертифицированная продукция</span><span class="marquee-dot">&bull;</span>
+      <span>Оптовые поставки</span><span class="marquee-dot">&bull;</span>
+      <span>Персональный менеджер</span><span class="marquee-dot">&bull;</span>
+      <!-- дубль для бесшовности -->
+      <span>Промышленные поставки</span><span class="marquee-dot">&bull;</span>
+      <span>Поставки по тендерам</span><span class="marquee-dot">&bull;</span>
+      <span>Без посредников</span><span class="marquee-dot">&bull;</span>
+      <span>Доставка по всей России</span><span class="marquee-dot">&bull;</span>
+      <span>Сертифицированная продукция</span><span class="marquee-dot">&bull;</span>
+      <span>Оптовые поставки</span><span class="marquee-dot">&bull;</span>
+      <span>Персональный менеджер</span><span class="marquee-dot">&bull;</span>
+    </div>
+  </div>
+
+  <!-- ============================================
+       СЕКЦИЯ 3: О КОМПАНИИ
+       ============================================ -->
+  <section class="section" id="about" style="background: var(--color-bg-white);">
+    <div class="container">
+      <div class="about-grid">
+        <div data-aos="fade-right">
+          <div class="section-label">О КОМПАНИИ</div>
+          <h2 class="section-title">LEADTENDER —<br><span style="font-size: 0.72em; font-weight: 600;">надёжный партнёр в сфере промышленного снабжения</span></h2>
+          <p class="mt-3" style="color: var(--color-text-body); line-height: 1.8;">
+            Мы специализируемся на комплексных поставках промышленного оборудования,<br class="desktop-br"> инструмента и расходных материалов для предприятий по всей России. Работаем напрямую<br class="desktop-br"> с заводами-производителями, что гарантирует подлинность продукции и лучшие цены.
+          </p>
+          <p class="mt-2" style="color: var(--color-text-body); line-height: 1.8;">
+            Участвуем в государственных и коммерческих тендерах, обеспечиваем полный<br class="desktop-br"> документооборот и логистику. Наша цель — сделать процесс закупки максимально<br class="desktop-br"> простым и прозрачным.
+          </p>
+
+          <div style="display: flex; justify-content: flex-end; margin-top: 32px;">
+            <a href="contacts.html" class="btn btn-outline">Связаться с нами →</a>
+          </div>
+        </div>
+
+        <div class="about-image-wrap" data-aos="fade-left">
+          <img src="image/about_us.webp" alt="О компании LEADTENDER" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TRUST BAR: СЕРТИФИКАТЫ
+       ============================================ -->
+  <section class="trust-bar" data-aos="fade-up">
+    <div class="container">
+      <div class="trust-bar-inner">
+        <a href="partner-detail.html?id=bkh#certs" class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+          </div>
+          <div class="trust-text">
+            <span class="trust-label">ТР ТС 010/2011</span>
+            <span class="trust-sub">Декларация ЕАЭС</span>
+          </div>
+        </a>
+        <a href="partner-detail.html?id=bkh#certs" class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="trust-text">
+            <span class="trust-label">EN 12413</span>
+            <span class="trust-sub">MPA Hannover</span>
+          </div>
+        </a>
+        <a href="partner-detail.html?id=bkh#certs" class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="trust-text">
+            <span class="trust-label">ISO 9001</span>
+            <span class="trust-sub">Менеджмент качества</span>
+          </div>
+        </a>
+        <a href="partner-detail.html?id=bkh#certs" class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="trust-text">
+            <span class="trust-label">ISO 14001</span>
+            <span class="trust-sub">Экология</span>
+          </div>
+        </a>
+        <a href="partner-detail.html?id=bkh#certs" class="trust-item">
+          <div class="trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div class="trust-text">
+            <span class="trust-label">ISO 45001</span>
+            <span class="trust-sub">Охрана труда</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+<!-- ============================================
+       СЕКЦИЯ 5: ПРЕИМУЩЕСТВА (тёмная)
+       ============================================ -->
+  <section class="section adv-section">
+    <div class="adv-bg-text">LEAD</div>
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <div class="section-label" style="color: var(--color-primary);">ПРЕИМУЩЕСТВА</div>
+        <h2 style="color: white; font-size: 36px; font-weight: 800; line-height: 1.15; margin-top: 12px;">Почему выбирают нас</h2>
+      </div>
+
+      <div class="adv-panels" data-aos="fade-up">
+        <div class="adv-panel">
+          <div class="adv-panel-num">01</div>
+          <div class="adv-panel-bottom">
+            <div class="adv-panel-title">ГАРАНТИЯ<br>КАЧЕСТВА</div>
+            <div class="adv-panel-desc">Вся продукция сертифицирована и поставляется напрямую от заводов-производителей. Предоставляем полный пакет документов: сертификаты, паспорта качества, гарантийные талоны.</div>
+          </div>
+        </div>
+        <div class="adv-panel">
+          <div class="adv-panel-num">02</div>
+          <div class="adv-panel-bottom">
+            <div class="adv-panel-title">ПОСТАВКИ<br>ПО ТЕНДЕРАМ</div>
+            <div class="adv-panel-desc">Имеем успешный опыт участия в государственных и коммерческих закупках по 44-ФЗ и 223-ФЗ. Знаем требования и специфику тендерных процедур.</div>
+          </div>
+        </div>
+        <div class="adv-panel">
+          <div class="adv-panel-num">03</div>
+          <div class="adv-panel-bottom">
+            <div class="adv-panel-title">ДОСТАВКА<br>ПО РФ</div>
+            <div class="adv-panel-desc">Оперативная отгрузка в любой регион России. Организуем доставку через проверенные транспортные компании, поможем с выбором способа и отслеживанием груза.</div>
+          </div>
+        </div>
+        <div class="adv-panel">
+          <div class="adv-panel-num">04</div>
+          <div class="adv-panel-bottom">
+            <div class="adv-panel-title">ПЕРСОНАЛЬНЫЙ<br>МЕНЕДЖЕР</div>
+            <div class="adv-panel-desc">За каждым клиентом закреплён персональный менеджер. Оперативные ответы, индивидуальные условия, помощь в подборе аналогов и формировании заказа.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       СЕКЦИЯ: КАК МЫ РАБОТАЕМ
+       ============================================ -->
+  <section class="section hw-section">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <div class="section-label">ПРОЦЕСС</div>
+        <h2 class="section-title">Как мы работаем</h2>
+      </div>
+      <div class="hw-grid" data-aos="fade-up" data-aos-delay="100">
+        <div class="hw-step">
+          <div class="hw-num hw-num-filled">1</div>
+          <div class="hw-title">Заявка</div>
+          <div class="hw-desc">Оставляете заявку на сайте или связываетесь с менеджером</div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-num hw-num-outline">2</div>
+          <div class="hw-title">Подбор</div>
+          <div class="hw-desc">Подбираем продукцию и формируем коммерческое предложение</div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-num hw-num-outline">3</div>
+          <div class="hw-title">Договор</div>
+          <div class="hw-desc">Готовим договор, счёт и полный пакет документов</div>
+        </div>
+        <div class="hw-step">
+          <div class="hw-num hw-num-filled">4</div>
+          <div class="hw-title">Доставка</div>
+          <div class="hw-desc">Отгружаем и доставляем в любой регион России</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       СЕКЦИЯ 6: НОВОСТИ
+       ============================================ -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="news-header" data-aos="fade-up">
+        <div>
+          <div class="section-label">НОВОСТИ</div>
+          <h2 class="section-title">Последние новости</h2>
+        </div>
+        <a href="news.html" class="btn btn-outline">Все новости →</a>
+      </div>
+
+      <div class="news-grid-wrap" data-aos="fade-up" data-aos-delay="100">
+        <button class="news-arrow news-arrow-left" id="news-left" aria-label="Назад">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="news-arrow news-arrow-right" id="news-right" aria-label="Вперёд">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 6 15 12 9 18"/></svg>
+        </button>
+      <div class="news-grid" id="news-carousel">
+        <a href="news-detail.html?id=6" class="news-card">
+          <div class="news-card-img">
+            <img src="image/bkh_news.webp" alt="Партнёрство с BKH" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-card-body">
+            <h3>Официальное партнёрство с заводом BKH</h3>
+            <span class="news-card-date">06.04.2026</span>
+          </div>
+        </a>
+
+        <a href="news-detail.html?id=1" class="news-card">
+          <div class="news-card-img">
+            <img src="image/disk_news.webp" alt="Шлифовальные диски" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-card-body">
+            <h3>Расширение ассортимента шлифовальных дисков</h3>
+            <span class="news-card-date">06.04.2026</span>
+          </div>
+        </a>
+
+        <a href="news-detail.html?id=5" class="news-card">
+          <div class="news-card-img">
+            <img src="image/isoserts_news.webp" alt="Сертификаты ISO" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-card-body">
+            <h3>Обновлены сертификаты ISO производителя BKH</h3>
+            <span class="news-card-date">06.04.2026</span>
+          </div>
+        </a>
+
+        <a href="news-detail.html?id=2" class="news-card">
+          <div class="news-card-img">
+            <img src="image/tp_tc_news.webp" alt="Декларация ТР ТС" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-card-body">
+            <h3>Получена декларация соответствия ТР ТС</h3>
+            <span class="news-card-date">06.04.2026</span>
+          </div>
+        </a>
+
+        <a href="news-detail.html?id=3" class="news-card">
+          <div class="news-card-img">
+            <img src="image/mpa_news.webp" alt="Испытания MPA Hannover" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-card-body">
+            <h3>Диски BKH прошли испытания MPA Hannover</h3>
+            <span class="news-card-date">06.04.2026</span>
+          </div>
+        </a>
+
+        <a href="news-detail.html?id=4" class="news-card">
+          <div class="news-card-img">
+            <img src="image/site_news.webp" alt="Новый сайт LEADTENDER" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <div class="news-card-body">
+            <h3>Запуск нового сайта компании LEADTENDER</h3>
+            <span class="news-card-date">06.04.2026</span>
+          </div>
+        </a>
+      </div>
+      </div><!-- /news-grid-wrap -->
+      <div class="mobile-btn-after">
+        <a href="news.html" class="btn btn-outline">Все новости →</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       СЕКЦИЯ 8: ФОРМА ОБРАТНОЙ СВЯЗИ
+       ============================================ -->
+  <section class="section" id="form" style="background: var(--color-bg-white);">
+    <div class="container">
+      <div class="contact-layout">
+        <!-- Left: info -->
+        <div class="contact-info" data-aos="fade-up">
+          <div class="section-label">СВЯЗАТЬСЯ С НАМИ</div>
+          <h2 style="font-size: 42px; font-weight: 800; color: var(--color-text-primary); line-height: 1.1; margin-top: 12px;">
+            Есть вопросы?<br><span style="color: var(--color-primary);">Напишите нам</span>
+          </h2>
+          <p style="color: var(--color-text-muted); margin-top: 20px; font-size: 16px; line-height: 1.7;">
+            Поможем подобрать оборудование, рассчитаем стоимость и подготовим коммерческое предложение.
+          </p>
+
+        </div>
+
+        <!-- Right: form -->
+        <div class="contact-form-wrap" data-aos="fade-up" data-aos-delay="100">
+          <p style="margin-bottom:16px;color:#475569;font-size:14px;">Демонстрационная версия: отправка заявок отключена.</p>
+          <form class="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="name">Ваше имя *</label>
+                <input type="text" class="form-input" id="name" name="name" placeholder="Имя Фамилия" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="phone">Ваш телефон *</label>
+                <input type="tel" class="form-input" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Ваш email *</label>
+                <input type="email" class="form-input" id="email" name="email" placeholder="mail@example.com" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="company">Компания</label>
+                <input type="text" class="form-input" id="company" name="company" placeholder="Название компании">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Ваше сообщение</label>
+              <textarea class="form-input form-textarea" id="message" name="message" placeholder="Опишите ваш запрос..."></textarea>
+            </div>
+            <div class="form-group">
+              <div class="form-checkbox">
+                <input type="checkbox" id="privacy" name="privacy" required>
+                <label for="privacy">Даю согласие на<br class="mobile-br"> <a href="privacy.html" target="_blank">обработку персональных данных</a></label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-secondary btn-lg w-full" style="border-radius: 50px;">Отправить заявку</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (injected by JS) -->
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/animations.js"></script>
+  <script>
+    window.addEventListener('load', function() {
+      setTimeout(function() {
+        document.getElementById('preloader').classList.add('hide');
+      }, 1400);
+    });
+  </script>
+
+  <!-- News carousel: arrows + drag scroll -->
+  <script>
+  (function() {
+    var grid = document.getElementById('news-carousel');
+    var leftBtn = document.getElementById('news-left');
+    var rightBtn = document.getElementById('news-right');
+    if (!grid) return;
+
+    var scrollAmt = 360;
+
+    if (leftBtn) leftBtn.addEventListener('click', function() {
+      grid.scrollBy({ left: -scrollAmt, behavior: 'smooth' });
+    });
+    if (rightBtn) rightBtn.addEventListener('click', function() {
+      grid.scrollBy({ left: scrollAmt, behavior: 'smooth' });
+    });
+
+    // Mobile uses native scroll (no custom touch handling)
+  })();
+  </script>
+</body>
+</html>
