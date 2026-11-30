@@ -1,4 +1,4 @@
-/* Product photos: existing overview, size-specific fronts, then reverse side. */
+/* Product photos: photographer's size-specific fronts, then reverse side. */
 (function () {
   'use strict';
 
@@ -9,8 +9,8 @@
   }
 
   function getPhotos(product) {
-    var photos = product.image ? [{ src: product.image, label: 'Общий вид' }] : [];
-    return photos.concat(product.gallery || []);
+    if (product.gallery && product.gallery.length) return product.gallery;
+    return product.image ? [{ src: product.image, label: 'Общий вид' }] : [];
   }
 
   function render(product, fallbackIcon) {
