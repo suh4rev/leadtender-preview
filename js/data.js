@@ -86,13 +86,13 @@ const PRODUCTS = [
   // === Шлифовальные диски ===
   { id: 4, name: "BKH-002 Диск шлифовальный", cat: "grind", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-002-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-002-125x3.webp", "thumbnail": "image/products/bkh-002-125x3-thumb.webp", "label": "125 × 3 мм"},
-      {"src": "image/products/bkh-002-125x6.webp", "thumbnail": "image/products/bkh-002-125x6-thumb.webp", "label": "125 × 6 мм"},
-      {"src": "image/products/bkh-002-150x3.webp", "thumbnail": "image/products/bkh-002-150x3-thumb.webp", "label": "150 × 3 мм"},
+      {"src": "image/products/bkh-002-125x3-clean-v2.webp", "thumbnail": "image/products/bkh-002-125x3-clean-v2-thumb.webp", "label": "125 × 3 мм"},
+      {"src": "image/products/bkh-002-125x6-clean-v2.webp", "thumbnail": "image/products/bkh-002-125x6-clean-v2-thumb.webp", "label": "125 × 6 мм"},
+      {"src": "image/products/bkh-002-150x3-clean-v2.webp", "thumbnail": "image/products/bkh-002-150x3-clean-v2-thumb.webp", "label": "150 × 3 мм"},
       {"src": "image/products/bkh-002-180x3.webp", "thumbnail": "image/products/bkh-002-180x3-thumb.webp", "label": "180 × 3 мм"},
       {"src": "image/products/bkh-002-180x6.webp", "thumbnail": "image/products/bkh-002-180x6-thumb.webp", "label": "180 × 6 мм"},
-      {"src": "image/products/bkh-002-230x3.webp", "thumbnail": "image/products/bkh-002-230x3-thumb.webp", "label": "230 × 3 мм"},
-      {"src": "image/products/bkh-002-230x6.webp", "thumbnail": "image/products/bkh-002-230x6-thumb.webp", "label": "230 × 6 мм"},
+      {"src": "image/products/bkh-002-230x3-clean-v2.webp", "thumbnail": "image/products/bkh-002-230x3-clean-v2-thumb.webp", "label": "230 × 3 мм"},
+      {"src": "image/products/bkh-002-230x6-clean-v2.webp", "thumbnail": "image/products/bkh-002-230x6-clean-v2-thumb.webp", "label": "230 × 6 мм"},
       {"src": "image/products/bkh-002-back.webp", "thumbnail": "image/products/bkh-002-back-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Усиленный шлифовальный диск из искусственных абразивов для металла. Форма: вогнутый, двойное армирование, цвет: чёрный. Предназначен для шлифовки и зачистки поверхностей, снятия фасок, выравнивания сварных швов.",
@@ -101,19 +101,19 @@ const PRODUCTS = [
   // === Лепестковые диски ===
   { id: 5, name: "BKH-031 Диск лепестковый (циркониевый)", cat: "flap", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-031-zi-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-031-zi-125.webp", "thumbnail": "image/products/bkh-031-zi-125-thumb.webp", "label": "125 мм"},
-      {"src": "image/products/bkh-031-zi-180.webp", "thumbnail": "image/products/bkh-031-zi-180-thumb.webp", "label": "180 мм"},
-      {"src": "image/products/bkh-031-zi-back.webp", "thumbnail": "image/products/bkh-031-zi-back-thumb.webp", "label": "Обратная сторона"}
+      {"src": "image/products/bkh-031-zi-125-clean-v2.webp", "thumbnail": "image/products/bkh-031-zi-125-clean-v2-thumb.webp", "label": "125 мм"},
+      {"src": "image/products/bkh-031-zi-180-clean-v2.webp", "thumbnail": "image/products/bkh-031-zi-180-clean-v2-thumb.webp", "label": "180 мм"},
+      {"src": "image/products/bkh-031-zi-back-clean-v2.webp", "thumbnail": "image/products/bkh-031-zi-back-clean-v2-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Шлифовальный лепестковый диск на тканевой основе для шлифования металла, нержавеющей стали и дерева. Абразив — оксид циркония. Подходит для работы с плоскими, выпуклыми и вогнутыми поверхностями.",
     specs: { "Модель": "BKH-031", "Тип": "Лепестковый торцевой", "Абразив": "Оксид циркония", "Материал обработки": "Металл, нержавеющая сталь, дерево", "Зернистость": "P40", "Посадочный диаметр": "22.2 мм", "Доступные размеры": "125 · 180 мм", "Артикулы": "BK031FZOP4012522, BK031FZOP4018022" } },
 
   { id: 6, name: "BKH-031 Диск лепестковый (оксид алюминия)", cat: "flap", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-031-al-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-031-al-125.webp", "thumbnail": "image/products/bkh-031-al-125-thumb.webp", "label": "125 мм"},
-      {"src": "image/products/bkh-031-al-150.webp", "thumbnail": "image/products/bkh-031-al-150-thumb.webp", "label": "150 мм"},
-      {"src": "image/products/bkh-031-al-180.webp", "thumbnail": "image/products/bkh-031-al-180-thumb.webp", "label": "180 мм"},
-      {"src": "image/products/bkh-031-al-back.webp", "thumbnail": "image/products/bkh-031-al-back-thumb.webp", "label": "Обратная сторона"}
+      {"src": "image/products/bkh-031-al-125-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-125-clean-v2-thumb.webp", "label": "125 мм"},
+      {"src": "image/products/bkh-031-al-150-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-150-clean-v2-thumb.webp", "label": "150 мм"},
+      {"src": "image/products/bkh-031-al-180-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-180-clean-v2-thumb.webp", "label": "180 мм"},
+      {"src": "image/products/bkh-031-al-back-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-back-clean-v2-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Шлифовальный лепестковый диск на тканевой основе для шлифования металла, нержавеющей стали и дерева. Абразив — оксид алюминия. Обеспечивает эффективную обработку кромок, сварных швов и подготовку поверхностей.",
     specs: { "Модель": "BKH-031", "Тип": "Лепестковый торцевой", "Абразив": "Оксид алюминия", "Материал обработки": "Металл, нержавеющая сталь, дерево", "Зернистость": "P40", "Посадочный диаметр": "22.2 мм", "Доступные размеры": "125 · 150 · 180 мм", "Артикулы": "BK031FAOP4012522, BK031FAOP4015022, BK031FAOP4018022" } }
