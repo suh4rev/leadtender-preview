@@ -53,32 +53,32 @@ const PRODUCTS = [
   // === Отрезные диски ===
   { id: 1, name: "BKH-001 Диск отрезной (чёрный)", cat: "cut", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-001-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-001-125x1-2.webp", "thumbnail": "image/products/bkh-001-125x1-2-thumb.webp", "label": "125 × 1,2 мм"},
-      {"src": "image/products/bkh-001-180x1-6.webp", "thumbnail": "image/products/bkh-001-180x1-6-thumb.webp", "label": "180 × 1,6 мм"},
-      {"src": "image/products/bkh-001-180x2-0.webp", "thumbnail": "image/products/bkh-001-180x2-0-thumb.webp", "label": "180 × 2,0 мм"},
-      {"src": "image/products/bkh-001-230x2-0.webp", "thumbnail": "image/products/bkh-001-230x2-0-thumb.webp", "label": "230 × 2,0 мм"},
-      {"src": "image/products/bkh-001-back.webp", "thumbnail": "image/products/bkh-001-back-thumb.webp", "label": "Обратная сторона"}
+      {"src": "image/products/bkh-001-125x1-2-transparent-v3.webp", "thumbnail": "image/products/bkh-001-125x1-2-transparent-v3-thumb.webp", "label": "125 × 1,2 мм"},
+      {"src": "image/products/bkh-001-180x1-6-transparent-v3.webp", "thumbnail": "image/products/bkh-001-180x1-6-transparent-v3-thumb.webp", "label": "180 × 1,6 мм"},
+      {"src": "image/products/bkh-001-180x2-0-transparent-v3.webp", "thumbnail": "image/products/bkh-001-180x2-0-transparent-v3-thumb.webp", "label": "180 × 2,0 мм"},
+      {"src": "image/products/bkh-001-230x2-0-transparent-v3.webp", "thumbnail": "image/products/bkh-001-230x2-0-transparent-v3-thumb.webp", "label": "230 × 2,0 мм"},
+      {"src": "image/products/bkh-001-back-transparent-v3.webp", "thumbnail": "image/products/bkh-001-back-transparent-v3-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Усиленный режущий диск из искусственных абразивов для резки металла и нержавеющей стали. Форма: прямой, двойное армирование, цвет: чёрный. Используется в металлообработке, строительстве, ремонте и на производственных предприятиях.",
     specs: { "Модель": "BKH-001", "Тип": "Отрезной, прямой", "Материал обработки": "Металл, нержавеющая сталь", "Армирование": "Двойное", "Посадочный диаметр": "22.2 мм", "Доступные размеры": "125×1.2 · 180×1.6 · 180×2.0 · 230×2.0 мм", "Артикулы": "BK001C21251222, BK001C21801622, BK001C21802022, BK001C22302022" } },
 
   { id: 2, name: "BKH-004 Диск отрезной (зелёный)", cat: "cut", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-004-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-004-125x1-2.webp", "thumbnail": "image/products/bkh-004-125x1-2-thumb.webp", "label": "125 × 1,2 мм"},
-      {"src": "image/products/bkh-004-180x1-6.webp", "thumbnail": "image/products/bkh-004-180x1-6-thumb.webp", "label": "180 × 1,6 мм"},
-      {"src": "image/products/bkh-004-230x2-0.webp", "thumbnail": "image/products/bkh-004-230x2-0-thumb.webp", "label": "230 × 2,0 мм"},
-      {"src": "image/products/bkh-004-back.webp", "thumbnail": "image/products/bkh-004-back-thumb.webp", "label": "Обратная сторона"}
+      {"src": "image/products/bkh-004-125x1-2-transparent-v3.webp", "thumbnail": "image/products/bkh-004-125x1-2-transparent-v3-thumb.webp", "label": "125 × 1,2 мм"},
+      {"src": "image/products/bkh-004-180x1-6-transparent-v3.webp", "thumbnail": "image/products/bkh-004-180x1-6-transparent-v3-thumb.webp", "label": "180 × 1,6 мм"},
+      {"src": "image/products/bkh-004-230x2-0-transparent-v3.webp", "thumbnail": "image/products/bkh-004-230x2-0-transparent-v3-thumb.webp", "label": "230 × 2,0 мм"},
+      {"src": "image/products/bkh-004-back-transparent-v3.webp", "thumbnail": "image/products/bkh-004-back-transparent-v3-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Усиленный режущий диск из искусственных абразивов для резки металла и нержавеющей стали. Форма: прямой, двойное армирование, цвет: зелёный. Применяется в металлообработке, строительстве и на производственных предприятиях.",
     specs: { "Модель": "BKH-004", "Тип": "Отрезной, прямой", "Материал обработки": "Металл, нержавеющая сталь", "Армирование": "Двойное", "Посадочный диаметр": "22.2 мм", "Доступные размеры": "125×1.2 · 180×1.6 · 230×2.0 мм", "Артикулы": "BK004C21251222, BK004C21801622, BK004C22302022" } },
 
   { id: 3, name: "BKH-005 Диск отрезной (чёрный)", cat: "cut", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-005-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-005-125x1-2.webp", "thumbnail": "image/products/bkh-005-125x1-2-thumb.webp", "label": "125 × 1,2 мм"},
-      {"src": "image/products/bkh-005-150x1-6.webp", "thumbnail": "image/products/bkh-005-150x1-6-thumb.webp", "label": "150 × 1,6 мм"},
-      {"src": "image/products/bkh-005-180x1-6.webp", "thumbnail": "image/products/bkh-005-180x1-6-thumb.webp", "label": "180 × 1,6 мм"},
-      {"src": "image/products/bkh-005-230x2-0.webp", "thumbnail": "image/products/bkh-005-230x2-0-thumb.webp", "label": "230 × 2,0 мм"},
-      {"src": "image/products/bkh-005-back.webp", "thumbnail": "image/products/bkh-005-back-thumb.webp", "label": "Обратная сторона"}
+      {"src": "image/products/bkh-005-125x1-2-transparent-v3.webp", "thumbnail": "image/products/bkh-005-125x1-2-transparent-v3-thumb.webp", "label": "125 × 1,2 мм"},
+      {"src": "image/products/bkh-005-150x1-6-transparent-v3.webp", "thumbnail": "image/products/bkh-005-150x1-6-transparent-v3-thumb.webp", "label": "150 × 1,6 мм"},
+      {"src": "image/products/bkh-005-180x1-6-transparent-v3.webp", "thumbnail": "image/products/bkh-005-180x1-6-transparent-v3-thumb.webp", "label": "180 × 1,6 мм"},
+      {"src": "image/products/bkh-005-230x2-0-transparent-v3.webp", "thumbnail": "image/products/bkh-005-230x2-0-transparent-v3-thumb.webp", "label": "230 × 2,0 мм"},
+      {"src": "image/products/bkh-005-back-transparent-v3.webp", "thumbnail": "image/products/bkh-005-back-transparent-v3-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Усиленный режущий диск из искусственных абразивов для резки металла. Форма: прямой, двойное армирование, цвет: чёрный. Предназначен для обработки чёрных металлов в промышленных и бытовых условиях.",
     specs: { "Модель": "BKH-005", "Тип": "Отрезной, прямой", "Материал обработки": "Металл", "Армирование": "Двойное", "Посадочный диаметр": "22.2 мм", "Доступные размеры": "125×1.2 · 150×1.6 · 180×1.6 · 230×2.0 мм", "Артикулы": "BK005C21251222, BK005C21501622, BK005C21801622, BK005C22302022" } },
@@ -86,14 +86,14 @@ const PRODUCTS = [
   // === Шлифовальные диски ===
   { id: 4, name: "BKH-002 Диск шлифовальный", cat: "grind", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-002-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-002-125x3-clean-v2.webp", "thumbnail": "image/products/bkh-002-125x3-clean-v2-thumb.webp", "label": "125 × 3 мм"},
+      {"src": "image/products/bkh-002-125x3-transparent-v3.webp", "thumbnail": "image/products/bkh-002-125x3-transparent-v3-thumb.webp", "label": "125 × 3 мм"},
       {"src": "image/products/bkh-002-125x6-clean-v2.webp", "thumbnail": "image/products/bkh-002-125x6-clean-v2-thumb.webp", "label": "125 × 6 мм"},
       {"src": "image/products/bkh-002-150x3-clean-v2.webp", "thumbnail": "image/products/bkh-002-150x3-clean-v2-thumb.webp", "label": "150 × 3 мм"},
-      {"src": "image/products/bkh-002-180x3.webp", "thumbnail": "image/products/bkh-002-180x3-thumb.webp", "label": "180 × 3 мм"},
-      {"src": "image/products/bkh-002-180x6.webp", "thumbnail": "image/products/bkh-002-180x6-thumb.webp", "label": "180 × 6 мм"},
+      {"src": "image/products/bkh-002-180x3-transparent-v3.webp", "thumbnail": "image/products/bkh-002-180x3-transparent-v3-thumb.webp", "label": "180 × 3 мм"},
+      {"src": "image/products/bkh-002-180x6-transparent-v3.webp", "thumbnail": "image/products/bkh-002-180x6-transparent-v3-thumb.webp", "label": "180 × 6 мм"},
       {"src": "image/products/bkh-002-230x3-clean-v2.webp", "thumbnail": "image/products/bkh-002-230x3-clean-v2-thumb.webp", "label": "230 × 3 мм"},
       {"src": "image/products/bkh-002-230x6-clean-v2.webp", "thumbnail": "image/products/bkh-002-230x6-clean-v2-thumb.webp", "label": "230 × 6 мм"},
-      {"src": "image/products/bkh-002-back.webp", "thumbnail": "image/products/bkh-002-back-thumb.webp", "label": "Обратная сторона"}
+      {"src": "image/products/bkh-002-back-transparent-v3.webp", "thumbnail": "image/products/bkh-002-back-transparent-v3-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Усиленный шлифовальный диск из искусственных абразивов для металла. Форма: вогнутый, двойное армирование, цвет: чёрный. Предназначен для шлифовки и зачистки поверхностей, снятия фасок, выравнивания сварных швов.",
     specs: { "Модель": "BKH-002", "Тип": "Шлифовальный, вогнутый", "Материал обработки": "Металл", "Армирование": "Двойное", "Посадочный диаметр": "22.2 мм", "Доступные размеры": "125×3 · 125×6 · 150×3 · 180×3 · 180×6 · 230×3 · 230×6 мм", "Артикулы": "BK002G21253022, BK002G21256022, BK002G21503022, BK002G21803022, BK002G21806022, BK002G22303022, BK002G22306022" } },
@@ -101,8 +101,8 @@ const PRODUCTS = [
   // === Лепестковые диски ===
   { id: 5, name: "BKH-031 Диск лепестковый (циркониевый)", cat: "flap", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-031-zi-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-031-zi-125-clean-v2.webp", "thumbnail": "image/products/bkh-031-zi-125-clean-v2-thumb.webp", "label": "125 мм"},
-      {"src": "image/products/bkh-031-zi-180-clean-v2.webp", "thumbnail": "image/products/bkh-031-zi-180-clean-v2-thumb.webp", "label": "180 мм"},
+      {"src": "image/products/bkh-031-zi-125-transparent-v3.webp", "thumbnail": "image/products/bkh-031-zi-125-transparent-v3-thumb.webp", "label": "125 мм"},
+      {"src": "image/products/bkh-031-zi-180-transparent-v3.webp", "thumbnail": "image/products/bkh-031-zi-180-transparent-v3-thumb.webp", "label": "180 мм"},
       {"src": "image/products/bkh-031-zi-back-clean-v2.webp", "thumbnail": "image/products/bkh-031-zi-back-clean-v2-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Шлифовальный лепестковый диск на тканевой основе для шлифования металла, нержавеющей стали и дерева. Абразив — оксид циркония. Подходит для работы с плоскими, выпуклыми и вогнутыми поверхностями.",
@@ -110,9 +110,9 @@ const PRODUCTS = [
 
   { id: 6, name: "BKH-031 Диск лепестковый (оксид алюминия)", cat: "flap", catParent: "abrasive", manufacturer: "bkh", image: "image/cards/bkh-031-al-front-back-v1.webp",
     gallery: [
-      {"src": "image/products/bkh-031-al-125-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-125-clean-v2-thumb.webp", "label": "125 мм"},
-      {"src": "image/products/bkh-031-al-150-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-150-clean-v2-thumb.webp", "label": "150 мм"},
-      {"src": "image/products/bkh-031-al-180-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-180-clean-v2-thumb.webp", "label": "180 мм"},
+      {"src": "image/products/bkh-031-al-125-transparent-v3.webp", "thumbnail": "image/products/bkh-031-al-125-transparent-v3-thumb.webp", "label": "125 мм"},
+      {"src": "image/products/bkh-031-al-150-transparent-v3.webp", "thumbnail": "image/products/bkh-031-al-150-transparent-v3-thumb.webp", "label": "150 мм"},
+      {"src": "image/products/bkh-031-al-180-transparent-v3.webp", "thumbnail": "image/products/bkh-031-al-180-transparent-v3-thumb.webp", "label": "180 мм"},
       {"src": "image/products/bkh-031-al-back-clean-v2.webp", "thumbnail": "image/products/bkh-031-al-back-clean-v2-thumb.webp", "label": "Обратная сторона"}
     ],
     description: "Шлифовальный лепестковый диск на тканевой основе для шлифования металла, нержавеющей стали и дерева. Абразив — оксид алюминия. Обеспечивает эффективную обработку кромок, сварных швов и подготовку поверхностей.",
